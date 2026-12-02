@@ -2,7 +2,7 @@
 layout: default
 title: 선형변환의 전사와 basis
 parent: 선형대수
-nav_order: 38
+nav_order: 37
 ---
 
 # 선형변환의 전사와 basis
