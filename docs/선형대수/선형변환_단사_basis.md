@@ -85,7 +85,7 @@ $$
 \sum c_i\vec{v_i}^\prime = \sum d_j\vec{n_j}
 $$
 
-그런데 두 basis의 합집합은 $V$의 basis이므로 위 수식에서 모든 계수가 0이어야 한다는 모순이 발생한다. 따라서 $V^\prime \cap N(T) = \set{\vec{0}}$이다. 정리하면 $V^\prime$의 basis $\vec{v_1}^\prime, ...,\vec{v_k}^\prime$에 대해 $T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime)$는 선형독립이고, $Im(T^\prime) = span(T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime))$이므로, $T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime)$는 $Im(T^\prime)$의 basis이다. 또한 위에서 본 필요충분조건에 따라 $T^\prime$은 단사이다. 
+그런데 두 basis의 합집합은 $V$의 basis이므로 위 수식에서 모든 계수가 0이어야 한다는 모순이 발생한다. 따라서 $V^\prime \cap N(T) = \set{\vec{0}}$이다. 정리하면 $V^\prime$의 basis $\vec{v_1}^\prime, ...,\vec{v_k}^\prime$에 대해 $T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime)$는 선형독립이고, $Im(T^\prime) = span(T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime))$이므로, $T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime)$는 $Im(T^\prime)$의 basis이다. 그리고 정의역의 basis를 선형변환한 것이 치역의 basis인 것은 위에서 본 것처럼 $T^\prime$이 단사인 것과 필요충분조건이다.
 
 그런데 $T(\vec{v}) = T^\prime(\vec{v})$니까 $T^\prime(\vec{v_1}^\prime), ...,T^\prime(\vec{v_k}^\prime)$은 $T(\vec{v_1}^\prime), ...,T(\vec{v_k}^\prime)$와 같다. 즉 $T(\vec{v_1}^\prime), ...,T(\vec{v_k}^\prime)$는 $Im(T^\prime)$의 basis이다. 그리고 $Im(T)$는 $T(\vec{v_i}^\prime)$들과 $T(\vec{n_j})$들의 선형결합이고, $T(\vec{n_j})$들의 선형결합은 항상 $\vec{0}$이다. 따라서 $Im(T)$는 $T(\vec{n_j})$들을 제외한 $T(\vec{v_i}^\prime)$들만의 $span$, 즉 $Im(T^\prime)$과 같은 벡터공간이다. 즉 두 선형변환의 정의역은 달라도 치역은 동일하다. 정리하면 $T(\vec{v_1}^\prime), ...,T(\vec{v_k}^\prime)$는 $Im(T^\prime)$의 basis인데, $Im(T^\prime)$은 $Im(T)$와 같은 벡터공간이니까 $Im(T)$의 basis라고도 말할 수 있다. $T$가 단사가 아니더라도 정의역의 basis에서 $N(T)$의 basis를 제외한 나머지 벡터들은 선형 변환 후 $Im(T)$의 basis가 된다. 
 
