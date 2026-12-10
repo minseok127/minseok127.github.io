@@ -52,4 +52,4 @@ $$
 \mathrm{CRPQ}(Q) = \sigma_{\text{label}}\Big( \bowtie_{(x \xrightarrow{\rho} y) \in E_q} \mathrm{RPQ}_{\rho}(G)[x, y] \Big)
 $$
 
-$\mathrm{RPQ}_\rho(G)[x,y]$의 $[x,y]$는 출발 정점 변수와 도착 정점 변수 column에 이름을 붙인 것이다. 예를 들어  $\mathrm{RPQ}_\rho(G)[x,y]$와 $\mathrm{RPQ}_\rho(G)[y,z]$를 JOIN할 경우, 첫 번째 RPQ atom의 도착 정점 column과 두 번째 RPQ atom의 출발 정점 column의 이름이 $y$로 같으므로 JOIN의 기준이 된다. 이렇게 모든 RPQ atom의 결과들을 JOIN한 결과는 조건 2만 만족한 상황이다. 따라서 JOIN 결과의 각 행들에 대해 쿼리에서 요구한 정점 변수들의 label과 해당 row의 정점 데이터 label들이 일치하는지 검사하는 필터링 $\sigma_{\text{label}}$을 적용하면 조건 1까지 확인하는 것이다.
+$\mathrm{RPQ_{\rho}}(G)[x,y]$의 $[x,y]$는 출발 정점 변수와 도착 정점 변수 column에 이름을 붙인 것이다. 예를 들어  $\mathrm{RPQ_\rho}(G)[x,y]$와 $\mathrm{RPQ_\rho}(G)[y,z]$를 JOIN할 경우, 첫 번째 RPQ atom의 도착 정점 column과 두 번째 RPQ atom의 출발 정점 column의 이름이 $y$로 같으므로 JOIN의 기준이 된다. 이렇게 모든 RPQ atom의 결과들을 JOIN한 결과는 조건 2만 만족한 상황이다. 따라서 JOIN 결과의 각 행들에 대해 쿼리에서 요구한 정점 변수들의 label과 해당 row의 정점 데이터 label들이 일치하는지 검사하는 필터링 $\sigma_{\text{label}}$을 적용하면 조건 1까지 확인하는 것이다.
