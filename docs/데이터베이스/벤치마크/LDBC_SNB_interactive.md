@@ -25,7 +25,7 @@ Driver 저장소에는 LDBC가 정한 SF 별 빈도 파일이 있다. 빈도 파
 
 Driver는 인자로 받은 thread_count 크기 만큼의 읽기 스레드풀을 사용한다. 그리고 스레드풀에 쿼리를 넣어줄 분배 스레드를 운영한다. 위에서 본 것처럼 SF 값과 TCR 값에 따라 IC 쿼리들의 예정 시각이 정해진다. 분배 스레드는 예정 시각에 도달하지 않았어도 스레드풀에 쿼리들을 순서대로 넣고, 스레드풀 안에 있는 스레드들은 쿼리들의 예정 시각까지 기다렸다가 실행한다. IC 쿼리가 수행된 후 나오는 결과값을 가지고 같은 스레드에서 IS 쿼리들을 실행한다. 즉 스레드풀에 들어가는 쿼리 종류는 IC뿐이고 IS는 스레드가 알아서 수행한다.
 
-![LDBC_SNB_interactive_2.png]((https://minseok127.github.io/docs/데이터베이스/벤치마크/LDBC_SNB_interactive_2.png)
+![LDBC_SNB_interactive_2.png](https://minseok127.github.io/docs/데이터베이스/벤치마크/LDBC_SNB_interactive_2.png)
 
 위 그림은 벤치마크의 스키마를 도식화한 것이다. 벤치마크 공식 문서에 나와있다. 크게 static, dynamic으로 구분된다. static은 워크로드 도중 삽입되지 않는 것들이고, dynamic은 워크로드 도중 삽입될 수 있는 것들이다. 벤치마크 v2에서는 삭제 연산도 추가되기에 dynamic은 워크로드 도중 삭제될 수 있는 대상들이기도 하다. 상자 모양은 정점 종류이고 끝이 검은색으로 차있는 화살표는 간선 종류이다. 끝이 비어있는 화살표는 상속을 의미한다. 예를 들어 정점 종류인 City, Country, Continent는 Place의 한 종류라는 것이다. 주의할 건 상속이라는 건 foreign key와 다른 개념이다. 예를 들어 Message를 상속 받는 Post는 Message의 속성들을 그대로 이어받으면서 자기만의 속성들을 추가하는 식이다.
 
