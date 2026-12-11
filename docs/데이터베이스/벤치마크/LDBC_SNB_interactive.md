@@ -19,7 +19,7 @@ Paramgen은 쿼리에 넣을 파라미터를 고르는 프로그램이다. Facto
 
 Benchmark driver는 Query parameters와 Updates를 받아서 실제 테스트 대상인 System under test (SUT)에 연산을 보내는 프로그램이다. SUT는 PostgreSQL 같은 실제 DBMS를 뜻한다. Driver는 처음에 thread_count (읽기 스레드 수), TCR (Time Compression Ratio), SF (Scale Factor) 등의 설정값을 받고 이에 따라 SUT에 연산들을 보낸다.
 
-벤치마크는 세 종류의 연산이 있다. IC (Interactive Complex read), IS (Interactive Short read), IU (Interactive Update)이다. Updates는 파일 하나가 아니라 여러 파일로 나뉘어 있는데, 그 파일 하나하나를 update stream이라고 부른다. 각 파일 안의 IU 연산은 예정 시각 순서로 정렬되어 있다. Driver는 update stream 마다 스레드 1개씩을 붙여서 IU를 수행하게 한다. Datagen이 Updates를 만드니까 Datagen의 설정에 따라 update stream의 개수가 정해진다. 또한 Driver의 설정에 따라 어떤 IU 종류를 수행할지 정할 수 있고, 그 결과 해당 종류만 담긴 stream은 아예 실행되지 않는다.
+벤치마크는 세 종류의 연산이 있다. IC (Interactive Complex read), IS (Interactive Short read), IU (Interactive Update)이다. Updates는 파일 하나가 아니라 여러 파일로 나뉘어 있는데, 그 파일 하나하나를 update stream이라고 부른다. 각 파일 안의 IU 연산은 예정 시각 순서로 정렬되어 있다. Driver는 update stream 마다 스레드 1개씩을 붙여서 IU를 수행하게 한다. Datagen이 Updates를 만드니까 Datagen의 설정에 따라 update stream의 개수가 정해진다. 또한 Driver 설정에 따라 어떤 IU 종류를 실행하지 않을 지 정할 수 있다. 그 결과 해당 종류만 담긴 stream은 아예 실행되지 않는다.
 
 Driver 저장소에는 LDBC가 정한 SF 별 빈도 파일이 있다. 빈도 파일에는 해당 SF 값에 대해서 update_interleave 및 LdbcQuery1_freq~LdbcQuery14_freq의 값이 얼마인지 적혀있다. update_interleave는 해당 SF에 대해서 Updates 연산들의 평균 간격이 얼마인지를 나타낸다. LdbcQuery1_freq~LdbcQuery14_freq는 IC 쿼리 14개에 대해서 각각의 빈도값이 얼마인지를 나타낸다. IC 쿼리들마다 실행 간격은 $\text{update interleave} \times freq_i$ 로 정해진다. 이 간격들은 driver가 받은 설정 값인 TCR 값에 따라 조정될 수 있다. TCR이 1이면 기본 간격을 그대로 사용하고 만약 이보다 작아지면 간격은 줄어든다. TCR은 Updates의 예정 시각과 읽기 쿼리들의 예정 시각 모두에 영향을 준다.
 
