@@ -15,7 +15,7 @@ LDBC는 Linked Data Benchmark Council이라는 협회 이름이다. 협회는 20
 
 위 그림은 벤치마크 공식 문서에 나오는 그림이다. 노란색 Software component는 프로그램이고, 파란색 Data artifact는 프로그램이 만들어내는 파일이다. 워크로드 시작 전에 Datagen 프로그램이 Data set, Updates, Factor tables를 만든다. Data set은 정점, 간선 데이터들이다. Scale Factor (SF)로 크기가 정해진다. SF는 데이터를 CSV로 저장했을 때의 크기(GiB)다. Updates는 워크로드 시작 후 새로운 데이터를 어느 시점들에 삽입할지(v2에서는 삭제 연산도 포함) 기록한 파일이다. Updates 파일의 각 줄은 삽입 연산 하나이고, 그 연산의 예정 시각이 함께 적혀 있다. Factor tables는 Data set의 통계이다. 다음 단계인 Paramgen이 쿼리 파라미터를 고르는 데만 쓴다.
 
-Paramgen은 쿼리에 넣을 파라미터를 고르는 프로그램이다. Factor tables를 입력으로 받고 Query parameters 파일들을 출력한다. Query parameters는 쿼리 종류마다 파일이 하나씩 있고, 각 행이 한 번 실행할 때 넣을 파라미터 값 한 세트다. Driver는 읽기 연산을 끼워 넣을 때마다 이 파일에서 다음 행을 꺼내 쿼리에 넣는다.
+Paramgen은 쿼리에 넣을 파라미터를 고르는 프로그램이다. Factor tables를 입력으로 받고 Query parameters 파일들을 출력한다. Query parameters는 쿼리 종류마다 파일이 하나씩 있고, 각 행이 한 번 실행할 때 넣을 파라미터 값 한 세트다. Driver는 읽기 연산을 데이터베이스에 요청할 때마다 이 파일에서 다음 행을 꺼내 쿼리에 넣는다.
 
 Benchmark driver는 Query parameters와 Updates를 받아서 실제 테스트 대상인 System under test (SUT)에 연산을 보내는 프로그램이다. SUT는 PostgreSQL 같은 실제 DBMS를 뜻한다. Driver는 처음에 thread_count (읽기 스레드 수), TCR (Time Compression Ratio), SF (Scale Factor) 등의 설정값을 받고 이에 따라 SUT에 연산들을 보낸다.
 
