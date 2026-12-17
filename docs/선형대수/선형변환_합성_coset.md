@@ -34,7 +34,7 @@ $$
 S(\vec{w}_0) = S(\vec{w}) \iff \vec{w} \in \vec{w}_0 + N(S)
 $$
 
-[coset]({% link docs/선형대수/coset.md %}) 페이지는 $\mathbb{R}^n$을 가정하지 않았기 때문에 일반적인 벡터공간에서도 성립한다. 페이지의 내용을 정리해보자. 모든 벡터들은 저마다 어떤 coset에 속한다. 서로 다른 coset들은 원소가 겹치지 않는다. coset에 속한 모든 원소들은 해당 coset의 대표원이 될 수 있다. 그리고 위에서 본 것처럼 같은 $N(S)$에 대한 coset에 속한 모든 벡터들은 선형변환 후 같은 벡터가 되고, 변환 후 서로 다른 벡터가 되면 다른 coset에 속하는 것이다.
+[coset]({% link docs/선형대수/coset.md %}) 페이지는 $\mathbb{R}^n$을 가정하지 않았기 때문에 일반적인 벡터공간에서도 성립한다. 페이지의 내용을 정리해보자. 모든 벡터들은 저마다 어떤 coset에 속한다. 서로 다른 coset들은 원소가 겹치지 않는다. coset에 속한 모든 원소들은 해당 coset의 대표원이 될 수 있다. 그리고 위에서 본 것처럼 같은 $N(S)$에 대한 coset에 속한 모든 벡터들은 선형변환 후 같은 벡터가 된다. 반대로 서로 다른 coset에 속한 벡터들은 변환 후 서로 다른 벡터가 된다.
 
 coset의 대표원 $\vec{w}$에 대해서, $Im(T) \cap \vec{w} + N(S) \neq \emptyset$인 것은 $\vec{t} \in Im(T) \land \vec{t} \in \vec{w} + N(S)$가 존재한다는 것과 같다. 이건 대표원 $\vec{w}$가 어떤 $\vec{n} \in N(S)$에 대해 $\vec{w} = \vec{t} - \vec{n}$으로 표현되는 것과 같다. 따라서 $\vec{w} \in Im(T) + N(S)$이다. 반대로 $\vec{w} \in Im(T) + N(S)$가 참이면 $\vec{t} \in Im(T), \vec{n} \in N(S)$에 대해 $\vec{w} = \vec{t} + \vec{n}$으로 나타낼 수 있다. $\vec{t} = \vec{w} - \vec{n}$이기 때문에 $\vec{t} \in Im(T) \land \vec{t} \in \vec{w} + N(S)$이다. 즉 $Im(T) \cap \vec{w} + N(S) \neq \emptyset$이다. 따라서 다음 필요충분조건이 성립한다.
 
