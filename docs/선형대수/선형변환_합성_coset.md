@@ -58,7 +58,7 @@ $$
 
 $Im(T) \cap N(S) = K$라고 하자. $N(S)$는 $K$와 $N(S) \setminus K$로 나뉜다. 따라서 어떤 $\vec{t} \in Im(T) \setminus N(S)$를 대표원으로 갖는 coset을 $\vec{t} + K$와 $\vec{t} + (N(S) \setminus K)$로 나눌 수 있다. 위에서 본 것처럼 사상 $P: N(S) \rightarrow \vec{t} + N(S)$는 전단사이다. 그리고 $P$를 $K$와 $N(S) \setminus K$에 적용하면 대응되는 치역은 $\vec{t} + K$, $\vec{t} + (N(S) \setminus K)$이다. 즉 coset을 나눈 두 집합의 크기는 각각 $K$와 $N(S) \setminus K$의 크기와 같다.
 
-$Im(T)$의 원소가 존재하는 coset을 생각해보자. 모든 벡터가 $Im(T) + N(S)$에 속한다. 그리고 coset에 속하는 임의의 벡터 $\vec{w}$와 $Im(T) \cap \vec{w} + N(S)$에 속하는 임의의 벡터 $\vec{t}$를 생각해보자. 위에서 본 것처럼 $\vec{w}$를 $Im(T) + N(S)$ 형태로 나타낼 때 사용되는 벡터는 같은 coset에 속한다. 그리고 $Im(T) \cap \vec{w} + N(S)$에 속한 벡터들은은 모두 coset의 대표원이 될 수 있으므로 분해에 사용될 수 있다. 따라서 $\vec{w}$를 $Im(T) + N(S)$ 형태로 표현할 수 있는 방법의 개수는 $\vec{t}$의 개수와 같다. 그리고 이건 위에서 본 것처럼 $Im(T) \cap N(S) = K$의 크기이다.
+$Im(T)$의 원소가 존재하는 coset을 생각해보자. 모든 벡터가 $Im(T) + N(S)$에 속한다. 그리고 coset에 속하는 임의의 벡터 $\vec{w}$와 $Im(T) \cap \vec{w} + N(S)$에 속하는 임의의 벡터 $\vec{t}$를 생각해보자. 위에서 본 것처럼 $\vec{w}$를 $Im(T) + N(S)$ 형태로 나타낼 때 사용되는 벡터 $\vec{t} \in Im(T)$는 같은 coset에 속한다. 그리고 $Im(T) \cap \vec{w} + N(S)$에 속한 벡터들은은 모두 coset의 대표원이 될 수 있으므로 분해에 사용될 수 있다. 따라서 $\vec{w}$를 $Im(T) + N(S)$ 형태로 표현할 수 있는 방법의 개수는 $\vec{t}$의 개수와 같다. 그리고 이건 위에서 본 것처럼 $Im(T) \cap N(S) = K$의 크기이다.
 
 ![선형변환_합성_coset.png](https://minseok127.github.io/docs/선형대수/선형변환_합성_coset.png)
 
