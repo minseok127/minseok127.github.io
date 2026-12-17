@@ -48,7 +48,7 @@ $Im(T)$의 원소가 존재하는 coset의 대표원을 $\vec{t} \in Im(T)$로 �
 
 [부분공간끼리의 연산]({% link docs/선형대수/부분공간_연산.md %}) 페이지에 따르면 $Im(T) \setminus N(S)$에 속하는 벡터와 $N(S) \setminus Im(T)$에 속하는 벡터를 더한 것은 $Im(T) \cup N(S)$ 밖에 존재한다. 따라서 $\vec{t}$에 $\vec{n} \in N(S) \setminus Im(T)$를 더하면 coset에는 속하지만 $Im(T)$에는 속하지 않는다. 그러나 $\vec{n} \in Im(T) \cap N(S)$를 더하면 $\vec{n} \in Im(T)$이기에 coset에 속하면서 $Im(T)$에도 속한다.
 
-어떤 $\vec{t} \in Im(T) \setminus N(S)$를 대표원으로 갖는 $\vec{t} + N(S)$를 생각해보자. 그리고 사상 $P: N(S) \rightarrow \vec{t} + N(S)$을 생각해보자. 대응 관계는 $P(\vec{n}) = \vec{t} + \vec{n}$이다. 임의의 두 벡터 $\vec{n}_1, \vec{n}_2 \in N(S)$에 대해 다음 조건문이 참이다.
+어떤 $\vec{t} \in Im(T) \setminus N(S)$를 대표원으로 갖는 $\vec{t} + N(S)$를 생각해보자. 그리고 사상 $P: N(S) \rightarrow \vec{t} + N(S)$를 생각해보자. 대응 관계는 $P(\vec{n}) = \vec{t} + \vec{n}$이다. 임의의 두 벡터 $\vec{n}_1, \vec{n}_2 \in N(S)$에 대해 다음 조건문이 참이다.
 
 $$
 \vec{t} + \vec{n}_1 = \vec{t} + \vec{n}_2 \implies \vec{n}_1 = \vec{n_2}
