@@ -42,7 +42,7 @@ $$
 Im(T) \cap \vec{w} + N(S) \neq \emptyset \iff \vec{w} \in Im(T) + N(S)
 $$
 
-$\vec{w}$는 coset의 대표원이다. 그리고 coset에 속한 모든 벡터는 대표원이 될 수 있다. 따라서 coset에 $Im(T)$의 원소가 존재하면 coset 내의 모든 벡터는 $Im(T) + N(S)$에 속한다. 반대로 coset에 $Im(T)$의 원소가 존재하지 않으면 coset 내의 모든 벡터는 $Im(T) + N(S)$에 속하지 않는다. 그리고 coset에 속하는 벡터를 $Im(T) + N(S)$ 형태로 나타냈을 때 사용되는 $\vec{t} \in Im(T)$는 같은 coset에 속한다.
+$\vec{w}$는 coset의 대표원이다. 그리고 coset에 속한 모든 벡터는 대표원이 될 수 있으므로 필요충분조건의 대상이 될 수 있다. 따라서 coset에 $Im(T)$의 원소가 존재하면 coset 내의 모든 벡터는 $Im(T) + N(S)$에 속한다. 반대로 coset에 $Im(T)$의 원소가 존재하지 않으면 coset 내의 모든 벡터는 $Im(T) + N(S)$에 속하지 않는다. 그리고 coset에 속하는 벡터를 $Im(T) + N(S)$ 형태로 나타냈을 때 사용되는 $\vec{t} \in Im(T)$는 같은 coset에 속한다.
 
 $Im(T)$의 원소가 존재하는 coset의 대표원을 $\vec{t} \in Im(T)$로 하면 coset의 모든 벡터들이 $\vec{t} + N(S)$ 형태로 표현된다. $\vec{t} \in Im(T) \cap N(S)$이면 $\vec{t} \in N(S)$인 것이기에 coset은 $N(S)$와 같다. $\vec{t} \in Im(T) \setminus N(S)$인 경우는 어떨까?
 
