@@ -35,7 +35,7 @@ PostgreSQL은 파티셔닝의 대상이 되는 테이블을 Partitioned Table이
 ![timescaledb_6.png](https://minseok127.github.io/docs/데이터베이스/시계열/timescaledb_6.png)
 ![timescaledb_7.png](https://minseok127.github.io/docs/데이터베이스/시계열/timescaledb_7.png)
 
-위 그림처럼 column store마다 인덱스가 있어서 요구된 시간대의 batch들이 어디에 있는지를 알 수 있다. 그리고 이전에 나온 것처럼 column store의 튜플들은 PostgreSQL의 튜플 헤더를 그대로 가지기 때문에 TimescaleDB의 Custom Scan Node가 아니더라도 Executor 모든 노드가 일반적인 튜플처럼 다룰 수 있다.
+위 그림처럼 column store마다 인덱스가 있어서 요구된 시간대의 batch들이 어디에 있는지를 알 수 있다. 그리고 이전에 나온 것처럼 column store의 튜플들은 PostgreSQL의 튜플 헤더를 그대로 가지기 때문에 TimescaleDB의 Custom Scan Node가 아니더라도 Executor의 모든 노드가 일반적인 튜플처럼 다룰 수 있다.
 
 유저가 보낸 SQL에는 Hyper table이 적혀있다. TimescaleDB의 hook은 Planning 단계에서 이를 row store에 대한 스캔으로 펼친다. 그리고 row store들이 완전히 column store로 변환되었는지, 아니면 부분적으로만 되었는지를 파악한다. 완전히 변환되었으면 column store에 대한 스캔으로 대체하고, 부분적으로 되었으면 row store에 대한 스캔을 유지하면서 column store에 대한 스캔을 추가한다. Column store에 대한 스캔은 TimescaleDB의 커스텀 노드로 감싼다. 그리고 batch의 시간 범위가 요구된 범위에 겹치는지를 검사하는 필터를 column store 스캔 노드들에 추가한다. 
 
