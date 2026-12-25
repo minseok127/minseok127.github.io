@@ -37,7 +37,7 @@ ExtGraph의 문제 의식은 서로 다른 간선 정의들에서 반복되는 J
 
 위의 그림을 보면 공유되지 않는 부분에 outer join을 쓰는 이유가 드러난다. 주문 o0는 고객 칼럼이 NULL이라서 고객과는 매칭되지 않는다. 그러나 판매자와는 매칭된다. JS-OJ는 서로 다른 간선 정의를 하나의 테이블로 나타내는 기법이기에, 적어도 하나의 간선 정의에 매칭된다면 merged query에 남겨야한다. 따라서 outer join을 쓴다.
 
-Buy, Sell 간선 정의를 합치는 예시에서는 left outer join을 해도 이전 단계에 비해 행의 수가 늘어나지 않았다. 따라서 간선 정의 개수에 비례해서 테이블 크기가 커지는 Ringo보다 크기와 연산 수에 대한 이점을 가질 수 있었다. 그런데 만약 left outer join을 할 때마다 행의 수가 늘어나면 어떨까? 다음 그림을 보자.
+Buy, Sell 간선 정의를 합치는 예시에서는 left outer join을 해도 이전 단계에 비해 행의 수가 늘어나지 않았다. 따라서 간선 정의 개수에 비례해서 행의 수가 많아지는 Ringo보다 크기와 연산 수에 대한 이점을 가질 수 있었다. 그런데 만약 left outer join을 할 때마다 행의 수가 늘어나면 어떨까? 다음 그림을 보자.
 
 ![extgraph_jsoj3.png](https://minseok127.github.io/docs/데이터베이스/그래프/extgraph_jsoj3.png)
 
