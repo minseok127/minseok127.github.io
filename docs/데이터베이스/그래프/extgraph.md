@@ -51,4 +51,4 @@ Co-pur 간선 정의를 위한 JOIN 과정에서 o1은 같은 아이템을 가�
 
 ![extgraph_jsmv2.png](https://minseok127.github.io/docs/데이터베이스/그래프/extgraph_jsmv2.png)
 
-JS-MV는 중복되는 JOIN을 Materialized View로 저장함으로써, 반복되는 JOIN 연산 비용을 I/O 비용으로 대체한 기법이다. 따라서 view가 자주 재사용되지 않으면 I/O 비용 때문에 Ringo보다 오히려 느려질 수 있다. 행의 수는 Ringo와 마찬가지로 간선 정의 수에 비례해서 선형적으로 늘어난다. 논문에서는 비용을 추정해서 공유되는 JOIN마다 JS-OJ와 JS-MV 중 어떤 기법을 쓸 지, 아니면 그냥 Ringo를 쓸 지 정한다. 
+JS-MV는 중복되는 JOIN을 Materialized View로 저장함으로써 반복되는 JOIN 연산 비용을 I/O 비용으로 대체한 기법이다. 따라서 view가 자주 재사용되지 않으면 I/O 비용 때문에 Ringo보다 오히려 느려질 수 있다. 행의 수는 Ringo와 마찬가지로 간선 정의 수에 비례해서 선형적으로 늘어난다. 논문에서는 비용을 추정해서 공유되는 JOIN마다 JS-OJ와 JS-MV 중 어떤 기법을 쓸 지, 아니면 그냥 Ringo를 쓸 지 정한다. 
