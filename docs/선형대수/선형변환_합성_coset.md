@@ -28,7 +28,7 @@ $$
 \vec{w} - \vec{w}_0 \in N(S) \implies S(\vec{w} - \vec{w}_0) = \vec{0}_X \implies S(\vec{w}_0) = S(\vec{w})
 $$
 
- $\vec{w} - \vec{w}_0 \in N(S) \iff \vec{w} \in \vec{w}_0 + N(S)$이다. 따라 필요충분조건이 성립한다.
+ $\vec{w} - \vec{w}_0 \in N(S) \iff \vec{w} \in \vec{w}_0 + N(S)$이다. 따라서 필요충분조건이 성립한다.
 
 $$
 S(\vec{w}_0) = S(\vec{w}) \iff \vec{w} \in \vec{w}_0 + N(S)
